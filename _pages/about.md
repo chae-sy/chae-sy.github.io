@@ -8,7 +8,7 @@ sitemap: true
 Hello 👋 My name is Seoyoon Chae, and I am a M.S. student working on efficient deep learning systems.
 
 I am currently M.S. student in Electrical and Computer Engineering at Sungkyunkwan University, advised by [Prof. Yulhwa Kim](https://eic.skku.edu). <br>
-Prior to that, I received my B.S. in Electroninc and Electrical Engineering from Sungkyunkwan University, Suwon, South Korea. 
+Prior to that, I received my B.S. in Electronic and Electrical Engineering from Sungkyunkwan University, Suwon, South Korea. 
 
 My research focuses on making large-scale AI models more memory-efficient, deployable, and practical for real-world systems.
 
