@@ -78,10 +78,11 @@
         Publications: show links ONLY here to avoid duplicate "Download".
         paperurl is relative path like /files/xxx.pdf so use relative_url.
       {%- endcomment -%}
-      {% if post.doi or post.paperurl or post.githuburl %}
+      {% assign doi = post.doi | default: '' | strip %}
+      {% if doi != '' or post.paperurl or post.githuburl %}
         <p class="pub-links">
-          {% if post.doi %}
-            <a href="https://doi.org/{{ post.doi }}" target="_blank" rel="noopener">DOI</a>
+          {% if doi != '' %}
+            <a href="https://doi.org/{{ doi | escape }}" target="_blank" rel="noopener">DOI</a>
           {% endif %}
           {% if post.paperurl %}
             <a href="{{ post.paperurl | relative_url }}">Download</a>
